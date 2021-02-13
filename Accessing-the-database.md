@@ -1,0 +1,1 @@
+Our DB is hosted at powerknapp.com, with Postgres.
